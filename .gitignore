@@ -1,0 +1,23 @@
+# Bloqueio preventivo: este repositório é apenas Vitrine Pública (NUNCA versionar código-fonte aqui)
+*.ts
+*.tsx
+*.js
+*.jsx
+*.mjs
+*.cjs
+*.java
+*.kt
+*.py
+*.sh
+*.ps1
+*.jks
+*.keystore
+*.map
+node_modules/
+src/
+android/
+scripts/
+tests/
+dist/
+.DS_Store
+Thumbs.db
